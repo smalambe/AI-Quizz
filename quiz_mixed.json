@@ -1,0 +1,50 @@
+[
+  {
+    "type": "mcq",
+    "question": "What is the primary purpose of regularisation in machine learning models?",
+    "options": [
+      "To add a penalty on large coefficients to reduce overfitting",
+      "To split the data into several folds for cross-validation",
+      "To learn the training data including its noise more closely",
+      "To increase the number of features in the dataset"
+    ],
+    "answer": 0,
+    "explanation": "Regularisation adds a penalty on large coefficients to specifically reduce overfitting, which happens when a model learns training data noise too closely."
+  },
+  {
+    "type": "tf",
+    "question": "Descriptive statistics are solely concerned with properties of the observed data, whereas inferential statistics involve the inference of properties of an underlying distribution given sampled observations from a larger population.",
+    "answer": true,
+    "explanation": "The notes explicitly state that descriptive statistics are solely concerned with observed data properties, while inferential statistics infer properties of an underlying distribution from a larger population."
+  },
+  {
+    "type": "short",
+    "question": "How many cut points of interest are there for q intervals when dividing numbers into q-quantiles?",
+    "answer": "There are q-1 cut points of interest for q intervals.",
+    "explanation": "The notes state that q-quantiles divide numbers into q intervals, and for q intervals there are q-1 cut points of interest."
+  },
+  {
+    "type": "mcq",
+    "question": "In the philosophy of aggregation, what does the median represent in a democratic vote where each value is represented by one voter preferring it?",
+    "answer": 2,
+    "options": [
+      "The winner of a plurality vote where each value runs as a candidate",
+      "The total value per individual voter",
+      "The value which is unbeatable by an absolute majority",
+      "The most common value chosen across all voters"
+    ],
+    "explanation": "According to the median voter model, the median represents the value that is unbeatable by an absolute majority, where half of the people prefer higher and the other half lower values."
+  },
+  {
+    "type": "tf",
+    "question": "For an even number of observations, the median is calculated as the mean of the two most central numbers.",
+    "answer": true,
+    "explanation": "The notes confirm that for n even, there are two middlemost values and the median is the mean of those two central numbers."
+  },
+  {
+    "type": "short",
+    "question": "What is the formula for the Mean Absolute Deviation (MAD) given in the notes?",
+    "answer": "MAD(x) = (1/n) * sum from i=1 to n of |xi - mu|",
+    "explanation": "The notes define Mean Absolute Deviation (MAD) as the mean of the absolute deviation from the mean: MAD(x)=1n sum(|xi - mu|)."
+  }
+]

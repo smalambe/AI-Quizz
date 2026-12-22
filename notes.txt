@@ -1,0 +1,174 @@
+Overfitting happens when a model learns the training data too closely, including its noise, so it performs well on training data but poorly on new data. Cross-validation splits the data into several folds and trains and tests the model on different folds to estimate hodw well it generalises. Regularisation adds a penalty on large coefficients to reduce overfitting.
+Philosophy of aggregation
+The mean represents total value per value
+Example: per capita income in a town is the total income per individual
+The median represents the value such that half of the values are lower and higher.
+In a democracy where each value is represented by one voter preferring it, the median is the value which is unbeatable by an absolute majority. Half of the people prefer higher the other half lower values. (Median voter model)
+The mode represents the most common value.
+In a democracy, the mode represents the winner of a plurality vote where each value runs as a candidate and the winner is the one with the most votes.
+
+
+
+Variance is the mean of the squared deviation from the mean: Var(x)=1n∑ni=1(xi−μ)2
+ where μ
+ (mu) is the mean.
+
+Standard deviation is the square root of the variance SD(x)=Var(x)−−−−−−√
+
+
+The standard deviation is often denoted σ
+ (sigma) and the variance σ2
+
+
+Mean absolute deviation (MAD) is the mean of the absolute deviation from the mean: MAD(x)=1n∑ni=1|xi−μ|
+
+
+Quantiles
+Cut points specifying intervals which contain equal amounts of values of the distribution.
+
+q
+-quantiles divide numbers into q
+ intervals covering all values.
+
+The quantiles are the cut points: For q
+ intervals there are q−1
+ cut points of interest.
+
+The one 2-quantile is the median
+The three 4-quantiles are called quartiles
+1st Qu. is the first quartile
+The second quartile is the median
+3rd Qu. is the third quartile
+100-quantiles are called percentiles
+
+
+TESTING: Do the following lines work?
+If not, why not? If yes, why?
+
+ggplot(aes(x = cty, y = hwy), mpg) + geom_point()
+ggplot(aes(x = cty, y = hwy), data = mpg) + geom_point()
+ggplot(mapping = aes(x = cty, y = hwy)) + geom_point(mpg)
+ggplot(aes(x = cty, y = hwy)) + geom_point(data = mpg)
+ggplot(mpg,aes(hwy, x = cty)) + geom_point() 
+ggplot(mapping = aes(y = hwy, x = cty)) + geom_point(mpg) 
+
+Solutions:
+1 No, data must be first
+2 Yes, with named argument data = works also as second argument
+3 No, data is missing
+4 No, aes() is take wrongly as data in ggplot
+5 Yes, x is specified with named argument, so the unnamed first argument is take as the second default argument
+6 No, in geom_point the first argument is mapping, so it must be aes()
+
+
+
+Summary piping and tidying
+A small data science task often boils down to one line of code using pipes like
+
+data |> wrangling_functions(*specifications*) |> tidying(*to_bring_in_shape*) |> ggpplot()
+
+(For R it is one line, but we may break it into several for a better overview.)
+
+Piping is a natural way of thinking in data science, so we also program that way.
+Tidying (for example pivot_longer) is often needed directly before a ggplot command.
+Tidying often require some string manipulations making new variables and variable names nice.
+How can I learn all this? 
+Do I need to learn it again for python?? 
+
+
+Descriptive vs. Inferential Statistics
+The process of using and analyzing summary statistics
+Solely concerned with properties of the observed data.
+Distinct from inferential statistics:
+Inference of properties of an underlying distribution given sampled observations from a larger population.
+Summary Statistics are used to summarize a set of observations to communicate the largest amount of information as simple as possible.
+
+Summary statistics
+Univariate (for one variable)
+
+Measures of location, or central tendency
+Measures of statistical dispersion
+Measure of the shape of the distribution like skewness or kurtosis
+Bivariate (for two variables)
+
+Measures of statistical dependence or correlation
+
+
+Measures of central tendency
+Goal: For a sequence of numerical observations x1,…,xn
+ we want to measure
+
+the “typical” value.
+a value summarizing the location of values on the numerical axis.
+Three different ways:
+
+Arithmetic mean (also mean, average): Sum of the all observations divided by the number of observations 1n∑ni=1xi
+Median: Assume x1≤x2≤⋯≤xn
+. Then the median is middlemost values in the sequence xn+12
+ when n
+ odd. For n
+ even there are two middlemost values and the median is xn2+xn+122
+Mode: The value that appears most often in the sequence.
+
+Measures of central tendency: Examples
+x <- c(1, 2, 4, 10, 300)
+mean(x)
+
+[1] 63.4
+median(x)
+
+[1] 4
+y <- c(-2, -2, 4, 7, 7, 7)
+mean(y)
+
+[1] 3.5
+median(y)
+
+[1] 5.5
+Median of an even number of numbers: Mean of two most central numbers.
+
+There is no function for the Mode in R.
+
+Mode <- function(x) {
+  ux <- unique(x)
+  ux[which.max(tabulate(match(x, ux)))]
+}
+
+Mode(y)
+
+[1] 7
+Mode(x)
+
+Warning: Mode is not unique and there is no fix like for the Median.
+
+
+Summary of the workflow steps
+Define a model
+Define a recipe for data preprocessing, feature engineering and selection
+Define a workflow that brings model and recipe together
+Nothing is computed so far!
+Fit the workflow with the training data
+Make predictions for the test data
+The purpose of modularization is to separate the different tasks and to make it easy to re-use and combine parts of it, e.g. to test and compare different versions or to do cross-validation with different splits of testing and training data.
+
+
+Look at fitted logistic regression
+peng_logreg_fit |> tidy()
+
+# A tibble: 9 × 5
+  term               estimate std.error statistic      p.value
+  <chr>                 <dbl>     <dbl>     <dbl>        <dbl>
+1 (Intercept)       -90.4      16.7        -5.41  0.0000000632
+2 speciesChinstrap   -6.06      1.90       -3.19  0.00142     
+3 speciesGentoo      -8.65      3.49       -2.48  0.0132      
+4 islandDream         0.752     1.15        0.656 0.512       
+5 islandTorgersen     0.380     1.13        0.335 0.737       
+6 bill_length_mm      0.532     0.150       3.56  0.000378    
+7 bill_depth_mm       1.79      0.456       3.93  0.0000866   
+8 flipper_length_mm   0.0552    0.0620      0.891 0.373       
+9 body_mass_g         0.00693   0.00162     4.27  0.0000193   
+What do the categorical predictors tell us? Which are signigficant?
+What do the numerical predictors tell us? Which are signigficant?
+Why is the coefficient for body_mass_g so small, but highly significant?
+
+

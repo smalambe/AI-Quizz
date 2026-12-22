@@ -1,0 +1,38 @@
+[
+  {
+    "type": "tf",
+    "question": "Overfitting occurs when a model learns the training data too closely, including its noise, leading to poor performance on new data.",
+    "answer": true,
+    "explanation": "Overfitting is defined as learning the training data and its noise too closely, resulting in good training performance but poor generalization to new data."
+  },
+  {
+    "type": "tf",
+    "question": "Regularisation adds a penalty on small coefficients to reduce overfitting.",
+    "answer": false,
+    "explanation": "Regularisation adds a penalty specifically on large coefficients, not small ones, to help reduce overfitting."
+  },
+  {
+    "type": "tf",
+    "question": "The median represents the value such that half of the values are lower and half are higher.",
+    "answer": true,
+    "explanation": "By definition in the notes, the median represents the value where half of the values are lower and higher."
+  },
+  {
+    "type": "tf",
+    "question": "For q intervals, there are q cut points of interest in a quantile distribution.",
+    "answer": false,
+    "explanation": "For q intervals, there are q - 1 cut points of interest, not q."
+  },
+  {
+    "type": "tf",
+    "question": "The three 4-quantiles are called quartiles.",
+    "answer": true,
+    "explanation": "The notes explicitly state that the three 4-quantiles are called quartiles."
+  },
+  {
+    "type": "tf",
+    "question": "Mean absolute deviation (MAD) is the mean of the squared deviation from the mean.",
+    "answer": false,
+    "explanation": "Mean absolute deviation is the mean of the absolute deviation from the mean, whereas variance uses the squared deviation."
+  }
+]

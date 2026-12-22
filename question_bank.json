@@ -1,0 +1,161 @@
+[
+  {
+    "type": "mcq",
+    "question": "What is the primary consequence of overfitting in a model?",
+    "options": [
+      "It performs well on training data but poorly on new data.",
+      "It performs well on new data but poorly on training data.",
+      "It ignores the noise in the training data entirely.",
+      "It always increases the size of the model coefficients."
+    ],
+    "answer": 0,
+    "explanation": "Overfitting happens when a model learns the training data and its noise too closely, causing good performance on training data but poor performance on new data.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "tf",
+    "question": "Regularisation adds a penalty on large coefficients to reduce overfitting.",
+    "answer": true,
+    "explanation": "The notes explicitly state that regularisation adds a penalty on large coefficients to reduce overfitting.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "short",
+    "question": "How many cut points of interest are there for q intervals in quantiles?",
+    "answer": "There are q - 1 cut points of interest.",
+    "explanation": "The notes state that for q intervals there are q - 1 cut points of interest.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "mcq",
+    "question": "In the median voter model, what does the median represent in a democracy?",
+    "answer": 2,
+    "options": [
+      "The winner of a plurality vote where each value runs as a candidate.",
+      "The total value per individual voter.",
+      "The value which is unbeatable by an absolute majority.",
+      "The most common value chosen by voters."
+    ],
+    "explanation": "The notes state that the median is the value which is unbeatable by an absolute majority, where half of the people prefer higher and the other half lower values.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "tf",
+    "question": "The three 4-quantiles are called percentiles.",
+    "answer": false,
+    "explanation": "The notes state that the three 4-quantiles are called quartiles, while 100-quantiles are called percentiles.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "short",
+    "question": "What is the definition of variance according to the notes?",
+    "answer": "Variance is the mean of the squared deviation from the mean.",
+    "explanation": "The notes define variance as the mean of the squared deviation from the mean, given by the formula Var(x) = (1/n) sum((xi - mu)^2).",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "short",
+    "question": "What does the median represent in terms of data values?",
+    "answer": "The median represents the value such that half of the values are lower and higher.",
+    "explanation": "The notes define the median as the value such that half of the values are lower and higher.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "tf",
+    "question": "The second quartile is defined as the mode of the distribution.",
+    "answer": false,
+    "explanation": "According to the notes, the second quartile is the median, not the mode.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "short",
+    "question": "What is the formula for Mean Absolute Deviation (MAD) given in the notes?",
+    "answer": "MAD(x) = (1/n) * sum from i=1 to n of |xi - mu|",
+    "explanation": "The notes define MAD as the mean of the absolute deviation from the mean: MAD(x)=1n sum of |xi-mu|.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-11-02"
+  },
+  {
+    "type": "mcq",
+    "question": "What is the primary purpose of regularisation in machine learning models?",
+    "options": [
+      "To add a penalty on large coefficients to reduce overfitting",
+      "To split the data into several folds for cross-validation",
+      "To learn the training data including its noise more closely",
+      "To increase the number of features in the dataset"
+    ],
+    "answer": 0,
+    "explanation": "Regularisation adds a penalty on large coefficients to specifically reduce overfitting, which happens when a model learns training data noise too closely.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  },
+  {
+    "type": "tf",
+    "question": "Descriptive statistics are solely concerned with properties of the observed data, whereas inferential statistics involve the inference of properties of an underlying distribution given sampled observations from a larger population.",
+    "answer": true,
+    "explanation": "The notes explicitly state that descriptive statistics are solely concerned with observed data properties, while inferential statistics infer properties of an underlying distribution from a larger population.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  },
+  {
+    "type": "short",
+    "question": "How many cut points of interest are there for q intervals when dividing numbers into q-quantiles?",
+    "answer": "There are q-1 cut points of interest for q intervals.",
+    "explanation": "The notes state that q-quantiles divide numbers into q intervals, and for q intervals there are q-1 cut points of interest.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  },
+  {
+    "type": "mcq",
+    "question": "In the philosophy of aggregation, what does the median represent in a democratic vote where each value is represented by one voter preferring it?",
+    "answer": 2,
+    "options": [
+      "The winner of a plurality vote where each value runs as a candidate",
+      "The total value per individual voter",
+      "The value which is unbeatable by an absolute majority",
+      "The most common value chosen across all voters"
+    ],
+    "explanation": "According to the median voter model, the median represents the value that is unbeatable by an absolute majority, where half of the people prefer higher and the other half lower values.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  },
+  {
+    "type": "tf",
+    "question": "For an even number of observations, the median is calculated as the mean of the two most central numbers.",
+    "answer": true,
+    "explanation": "The notes confirm that for n even, there are two middlemost values and the median is the mean of those two central numbers.",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  },
+  {
+    "type": "short",
+    "question": "What is the formula for the Mean Absolute Deviation (MAD) given in the notes?",
+    "answer": "MAD(x) = (1/n) * sum from i=1 to n of |xi - mu|",
+    "explanation": "The notes define Mean Absolute Deviation (MAD) as the mean of the absolute deviation from the mean: MAD(x)=1n sum(|xi - mu|).",
+    "source": "quiz_mixed.json",
+    "verification": "passed",
+    "added": "2026-12-22"
+  }
+]

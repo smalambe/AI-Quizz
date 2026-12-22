@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the primary cause of overfitting in a machine learning model?",
+    "options": [
+      "The model ignores the training data entirely and focuses only on new data.",
+      "The model learns the training data too closely, including its noise.",
+      "The model uses too few coefficients and regularisation penalties.",
+      "The model relies exclusively on cross-validation folds for training."
+    ],
+    "answer": 1,
+    "explanation": "Overfitting occurs when a model learns the training data too closely, including its noise, which leads to poor performance on new data."
+  },
+  {
+    "question": "In the context of the philosophy of aggregation, what does the median represent in a democracy according to the median voter model?",
+    "options": [
+      "The total value per individual voter",
+      "The winner of a plurality vote where each value runs as a candidate",
+      "The value which is unbeatable by an absolute majority",
+      "The most common value preferred by the electorate"
+    ],
+    "answer": 2,
+    "explanation": "The median represents the value which is unbeatable by an absolute majority, where half of the people prefer higher and the other half lower values."
+  },
+  {
+    "question": "How many cut points of interest are there for q-quantiles that divide numbers into q intervals?",
+    "options": [
+      "q",
+      "q - 1",
+      "q + 1",
+      "q / 2"
+    ],
+    "answer": 1,
+    "explanation": "For q intervals, there are q-1 cut points of interest that act as cut points specifying intervals containing equal amounts of values."
+  },
+  {
+    "question": "What is the relationship between variance and standard deviation?",
+    "options": [
+      "Standard deviation is the square root of the variance.",
+      "Variance is the square root of the standard deviation.",
+      "Standard deviation is equal to the variance squared.",
+      "Variance and standard deviation are always identical values."
+    ],
+    "answer": 0,
+    "explanation": "Standard deviation is defined as the square root of the variance, where variance is denoted as sigma squared and standard deviation as sigma."
+  },
+  {
+    "question": "What is the second quartile also known as?",
+    "options": [
+      "The mode",
+      "The mean",
+      "The median",
+      "The first quartile"
+    ],
+    "answer": 2,
+    "explanation": "The three 4-quantiles are called quartiles, and the second quartile is specifically the median."
+  }
+]
